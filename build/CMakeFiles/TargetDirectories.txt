@@ -1,0 +1,3 @@
+/home/owusu/Engine/build/CMakeFiles/main.dir
+/home/owusu/Engine/build/CMakeFiles/edit_cache.dir
+/home/owusu/Engine/build/CMakeFiles/rebuild_cache.dir
